@@ -2,7 +2,7 @@
   "type": "module",
   "dependencies": {
     "discord.js": "^14.27.0",
-    "pg": "^8.22.0"
+    "pg": "^8.23.0"
   },
   "scripts": {
     "start": "node app",
